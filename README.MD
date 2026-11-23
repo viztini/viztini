@@ -1,5 +1,5 @@
 computer technology student
 
-contributor to @google & @gentoo
+contributor to @google
 
 contact me: viztini@proton.me
