@@ -1,5 +1,5 @@
-computer technology student
+computer technology student & mac os lover <3
 
-contributor to @google
+contributor to [@google](https://github.com/google/command-fds)
 
-contact me: viztini@proton.me
+> find me in the [wired](https://news.ycombinator.com/user?id=viztini)
