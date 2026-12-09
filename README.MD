@@ -7,7 +7,7 @@ contributor to [@google](https://github.com/google/command-fds)
 
 <br>
 
-open source dev, google contributor btw. i like the seam where hardware dissolves into code
+open source dev, google contributor btw. i like writing low level code
 
 - **languages:** c, rust, shell, python, javascript, html and css
 - **open source:** i've contributed to [google](https://github.com/google/command-fds)
