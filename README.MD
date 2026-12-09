@@ -1,13 +1,11 @@
 dev with too much time & mac os lover <3
 
-contributor to [@google](https://github.com/google/command-fds)
-
 <details>
   <summary><b>more about me</b></summary>
 
 <br>
 
-open source dev, google contributor btw. i like writing low level code
+open source dev. i like writing low level code
 
 - **languages:** c, rust, shell, python, javascript, html and css
 - **open source:** i've contributed to [google](https://github.com/google/command-fds)
@@ -33,7 +31,7 @@ source is private for now. more at [viztini.github.io](https://viztini.github.io
 - retro computing
 - counter-strike
 - thinkpads
-- malware
+- malware analysis
 - and of course... programming
 
 ### elsewhere
