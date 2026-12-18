@@ -1,4 +1,4 @@
-dev with too much time & mac os lover <3
+programmer
 
 <details>
   <summary><b>about me</b></summary>
@@ -17,11 +17,7 @@ open source dev. i like writing low level code
 
 freestanding c17 kernel, custom uefi bootloader, built with clang and lld. ring 3 userland, no glibc, no telemetry.
 
-- boots to a login prompt at milestone 4
-- pmm, vmm and stress tests pass at boot
-- linux x86_64 syscall abi, fork/execve, pipes, preemptive scheduler
-
-source is private for now. more at [viztini.github.io](https://viztini.github.io)
+source is private for now. more info over at [viztini.github.io](https://viztini.github.io)
 
 ### interests
 
