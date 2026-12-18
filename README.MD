@@ -36,7 +36,3 @@ source is private for now. more info over at [viztini.github.io](https://viztini
 - find me in the [wired](https://news.ycombinator.com/user?id=viztini)
 
 </details>
-
-<p align="center">
-  <img src="thinkanv-wallpaper.png" alt="ThinkANV, BSD, and Linux" width="800" />
-</p>
