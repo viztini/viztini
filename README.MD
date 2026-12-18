@@ -1,7 +1,7 @@
 dev with too much time & mac os lover <3
 
 <details>
-  <summary><b>more about me</b></summary>
+  <summary><b>about me</b></summary>
 
 <br>
 
@@ -40,3 +40,7 @@ source is private for now. more at [viztini.github.io](https://viztini.github.io
 - find me in the [wired](https://news.ycombinator.com/user?id=viztini)
 
 </details>
+
+<p align="center">
+  <img src="thinkanv-wallpaper.png" alt="ThinkANV, BSD, and Linux" width="800" />
+</p>
