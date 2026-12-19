@@ -1,11 +1,9 @@
-programmer
-
 <details>
   <summary><b>about me</b></summary>
 
 <br>
 
-open source dev. i like writing low level code
+programmer. i like writing low level code
 
 - **languages:** c, rust, shell, python, javascript, html and css
 - **open source:** i've contributed to [google](https://github.com/google/command-fds) & [github](https://github.com/github/twirp-rs)
