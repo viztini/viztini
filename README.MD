@@ -8,7 +8,7 @@ programmer
 open source dev. i like writing low level code
 
 - **languages:** c, rust, shell, python, javascript, html and css
-- **open source:** i've contributed to [google](https://github.com/google/command-fds)
+- **open source:** i've contributed to [google](https://github.com/google/command-fds) & [github](https://github.com/github/twirp-rs)
 - **building:** thinkanv, an operating system written from scratch
 
 ### current project: thinkanv
